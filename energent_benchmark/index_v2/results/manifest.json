@@ -1,0 +1,103 @@
+{
+  "packageId": "Energent-Benchmark-Index-2.0-2026-12-28",
+  "datasetId": "power_trade_standard_v2",
+  "datasetVersion": "2026.11.30",
+  "scoringStandard": "Energent Scoring v2（2026-12-01）",
+  "agentCount": 12,
+  "caseCountPerAgent": 100,
+  "executionCount": 1200,
+  "testedModel": "deepseek-v4.1-flash",
+  "access": "PUBLIC",
+  "dataLicense": "CC-BY-4.0",
+  "formalLeaderboardEligible": true,
+  "snapshotDate": "2026-12-28",
+  "scoringRevision": "2026-12-01.4",
+  "agents": [
+    {
+      "id": "energent-harness",
+      "name": "Energent Harness"
+    },
+    {
+      "id": "workbuddy",
+      "name": "WorkBuddy"
+    },
+    {
+      "id": "codex",
+      "name": "Codex"
+    },
+    {
+      "id": "crewai",
+      "name": "CrewAI"
+    },
+    {
+      "id": "agentscope",
+      "name": "AgentScope"
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph"
+    },
+    {
+      "id": "google-adk",
+      "name": "Google ADK"
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes Agent"
+    },
+    {
+      "id": "goose",
+      "name": "Goose"
+    },
+    {
+      "id": "pi",
+      "name": "Pi"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode"
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw"
+    }
+  ],
+  "includesOriginalRunFiles": false,
+  "summary": {
+    "modelEvents": 34003,
+    "toolEvents": 39965,
+    "excludedRequests": 36,
+    "missingToken": 179,
+    "timeout": 126,
+    "zeros": 155,
+    "judgeErrors": [
+      [
+        "crewai",
+        "PTS2-056",
+        "execution"
+      ]
+    ],
+    "notApplicable": [
+      [
+        "execution",
+        "codex",
+        "PTS2-014"
+      ],
+      [
+        "execution",
+        "goose",
+        "PTS2-014"
+      ],
+      [
+        "execution",
+        "pi",
+        "PTS2-014"
+      ],
+      [
+        "execution",
+        "opencode",
+        "PTS2-014"
+      ]
+    ]
+  }
+}
