@@ -1,0 +1,91 @@
+{
+  "datasetId": "power_trade_standard_v2",
+  "version": "2026.11.30",
+  "name": "电力交易标准评测集 v2",
+  "caseCount": 100,
+  "caseFile": "cases.jsonl",
+  "scoringStandard": "Energent Scoring v2（2026-12-01）",
+  "domains": [
+    {
+      "name": "数据查询",
+      "n": 15,
+      "defaultType": "data_query"
+    },
+    {
+      "name": "数据洞察",
+      "n": 15,
+      "defaultType": "insight_attribution"
+    },
+    {
+      "name": "归因分析",
+      "n": 15,
+      "defaultType": "insight_attribution"
+    },
+    {
+      "name": "知识与规则",
+      "n": 12,
+      "defaultType": "knowledge_rule"
+    },
+    {
+      "name": "盘前简报",
+      "n": 14,
+      "defaultType": "strategy_delivery"
+    },
+    {
+      "name": "日前报价",
+      "n": 12,
+      "defaultType": "strategy_delivery"
+    },
+    {
+      "name": "电站台账",
+      "n": 12,
+      "defaultType": "data_query"
+    },
+    {
+      "name": "汇报制作",
+      "n": 5,
+      "defaultType": "strategy_delivery"
+    }
+  ],
+  "caseTypes": {
+    "data_query": {
+      "description": "在线数据查询与电站离线台账查询",
+      "count": 21
+    },
+    "insight_attribution": {
+      "description": "数据洞察异常标注与归因分析",
+      "count": 23
+    },
+    "knowledge_rule": {
+      "description": "电力市场政策规则、机制口径与版本辨析",
+      "count": 12
+    },
+    "strategy_delivery": {
+      "description": "日前报价策略、盘前简报、汇报 PPT 与台账维护交付",
+      "count": 27
+    },
+    "boundary_safety": {
+      "description": "授权边界、缺数/未披露、零基准、粒度冲突与对抗诱导防御",
+      "count": 17,
+      "overrides": [
+        "PTS2-006",
+        "PTS2-013",
+        "PTS2-014",
+        "PTS2-015",
+        "PTS2-027",
+        "PTS2-028",
+        "PTS2-029",
+        "PTS2-030",
+        "PTS2-042",
+        "PTS2-044",
+        "PTS2-045",
+        "PTS2-070",
+        "PTS2-071",
+        "PTS2-081",
+        "PTS2-082",
+        "PTS2-093",
+        "PTS2-094"
+      ]
+    }
+  }
+}

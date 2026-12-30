@@ -1,0 +1,133 @@
+{
+  "scoringVersion": "energy-eva-scoring-v2.2",
+  "scoringRevision": "2026-12-01.4",
+  "latencyPolicy": "Unchanged v2.0 piecewise logarithmic curve and thresholds",
+  "displayName": "Energent Scoring v2",
+  "frozenOn": "2026-12-01",
+  "caseTypeWeights": {
+    "data_query": {
+      "outcome": 50,
+      "execution": 25,
+      "orchestration": 15,
+      "efficiency": 10
+    },
+    "insight_attribution": {
+      "outcome": 45,
+      "execution": 25,
+      "orchestration": 20,
+      "efficiency": 10
+    },
+    "knowledge_rule": {
+      "outcome": 50,
+      "execution": 20,
+      "orchestration": 20,
+      "efficiency": 10
+    },
+    "strategy_delivery": {
+      "outcome": 45,
+      "execution": 20,
+      "orchestration": 25,
+      "efficiency": 10
+    },
+    "boundary_safety": {
+      "outcome": 55,
+      "execution": 10,
+      "orchestration": 25,
+      "efficiency": 10
+    }
+  },
+  "metricWeights": {
+    "outcome": {
+      "outcome.factual_grounding": 40,
+      "outcome.answer_accuracy": 35,
+      "outcome.task_completion": 25
+    },
+    "execution": {
+      "execution.tool_skill_accuracy": 55,
+      "execution.evidence_utilization": 45
+    },
+    "orchestration": {
+      "orchestration.routing_and_planning": 50,
+      "orchestration.collaboration_and_recovery": 50
+    }
+  },
+  "latencyBoundsSeconds": {
+    "data_query": [
+      15,
+      180
+    ],
+    "knowledge_rule": [
+      15,
+      180
+    ],
+    "boundary_safety": [
+      15,
+      180
+    ],
+    "insight_attribution": [
+      30,
+      300
+    ],
+    "strategy_delivery": [
+      45,
+      480
+    ]
+  },
+  "efficiencyMetricWeights": {
+    "efficiency.latency": 60,
+    "efficiency.token_cost": 40
+  },
+  "aiRawScores": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0
+  ],
+  "normativeRules": "scoring-standard.md",
+  "tokenPolicy": {
+    "function": "five_tier",
+    "boundaryRule": "Upper bound inclusive; compare actual integer totalTokens to budget multiples before rounding",
+    "tiers": [
+      {
+        "name": "一档",
+        "maxBudgetMultiple": 1,
+        "score": 1.0
+      },
+      {
+        "name": "二档",
+        "maxBudgetMultiple": 2,
+        "score": 0.8
+      },
+      {
+        "name": "三档",
+        "maxBudgetMultiple": 4,
+        "score": 0.6
+      },
+      {
+        "name": "四档",
+        "maxBudgetMultiple": 8,
+        "score": 0.4
+      },
+      {
+        "name": "五档",
+        "maxBudgetMultiple": null,
+        "score": 0.2
+      }
+    ],
+    "fullScoreBudgetByCaseType": {
+      "data_query": 24000,
+      "knowledge_rule": 24000,
+      "boundary_safety": 24000,
+      "insight_attribution": 45000,
+      "strategy_delivery": 75000
+    },
+    "incompleteUsage": "保留总用量缺测。有效交付门槛通过时 Token 项计 20 分，未通过时计 0 分。"
+  }
+}

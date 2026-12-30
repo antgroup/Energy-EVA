@@ -1,0 +1,39 @@
+Energent Benchmark data and provenance
+
+AgentX Bench
+The agentx_bench directory is an unchanged copy of the corresponding
+directory from antgroup/Energy-EVA at revision
+7b1d3acce73ad2b158704c6515853666a092b5fc.
+The upstream project identifies CC BY 4.0 for its data. Retain the
+upstream attribution and any source-specific notices when redistributing.
+https://github.com/antgroup/Energy-EVA/tree/7b1d3acce73ad2b158704c6515853666a092b5fc
+https://creativecommons.org/licenses/by/4.0/
+
+Energent Benchmark Index 2.0
+SPDX-License-Identifier: CC-BY-4.0
+
+The Energent Benchmark contributors license the following material under
+Creative Commons Attribution 4.0 International (CC BY 4.0), to the extent
+they hold the rights to license it.
+
+- index_v2/datasets/power_trade_standard_v2/ (case definitions and suite metadata)
+- index_v2/results/ (per-case evaluation data and snapshot metadata)
+- index_v2/rankings/ (ranking data and tables)
+
+You may share and adapt the licensed material, including for commercial
+purposes. Give appropriate credit, retain the supplied notices, link to the
+license, and indicate any changes. Attribution must not imply endorsement.
+
+Suggested attribution
+Energent Benchmark contributors, Energent Benchmark Index 2.0,
+power_trade_standard_v2 (2026.11.30), results dated 2026-12-28, CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+Full license terms
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+This grant excludes raw traces, private inputs, credentials, third-party
+logos and trademarks, and other material outside the contributors' rights.
+See index_v2/results/manifest.json for the scope of this results snapshot.
+
+The source code license is in LICENSE.

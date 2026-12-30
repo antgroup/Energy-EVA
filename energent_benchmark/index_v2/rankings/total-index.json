@@ -1,0 +1,105 @@
+{
+  "indexCode": "totalIndex",
+  "dataset": "power_trade_standard_v2",
+  "datasetVersion": "2026.11.30",
+  "scoring": "Energent Scoring v2（2026-12-01）",
+  "targetModel": "deepseek-v4.1-flash",
+  "ranking": [
+    {
+      "rank": 1,
+      "subjectId": "energent-harness",
+      "subjectName": "Energent Harness",
+      "index": 80.86310151148795,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 2,
+      "subjectId": "workbuddy",
+      "subjectName": "WorkBuddy",
+      "index": 58.89491077395988,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 3,
+      "subjectId": "codex",
+      "subjectName": "Codex",
+      "index": 51.910198672120536,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 4,
+      "subjectId": "crewai",
+      "subjectName": "CrewAI",
+      "index": 50.16940245816488,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 5,
+      "subjectId": "agentscope",
+      "subjectName": "AgentScope",
+      "index": 48.010407304209245,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 6,
+      "subjectId": "langgraph",
+      "subjectName": "LangGraph",
+      "index": 47.62143639680842,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 7,
+      "subjectId": "google-adk",
+      "subjectName": "Google ADK",
+      "index": 46.69903142821932,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 8,
+      "subjectId": "hermes",
+      "subjectName": "Hermes Agent",
+      "index": 45.72643499251225,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 9,
+      "subjectId": "goose",
+      "subjectName": "Goose",
+      "index": 45.51110191473845,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 10,
+      "subjectId": "pi",
+      "subjectName": "Pi",
+      "index": 43.50347613642681,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 11,
+      "subjectId": "opencode",
+      "subjectName": "OpenCode",
+      "index": 38.372500670156946,
+      "applicableCases": 100,
+      "selectedCases": 100
+    },
+    {
+      "rank": 12,
+      "subjectId": "openclaw",
+      "subjectName": "OpenClaw",
+      "index": 23.092379970590816,
+      "applicableCases": 100,
+      "selectedCases": 100
+    }
+  ]
+}
