@@ -1,0 +1,94 @@
+README.md
+  s_ac6f6ff71ba4b8::t_addd6649c13015 8,12-13,15,21-22,115-117
+energent_benchmark/.gitignore
+  s_ac6f6ff71ba4b8::t_bc3e5c9f3c7f67 1-30
+energent_benchmark/CONTRIBUTING.md
+  s_ac6f6ff71ba4b8::t_4ba3bf0f96ace4 1-34
+energent_benchmark/DATA_LICENSE
+  s_ac6f6ff71ba4b8::t_9ad91605702457 1-39
+energent_benchmark/LEGAL.md
+  s_ac6f6ff71ba4b8::t_a708ec7a834fc2 1-7
+energent_benchmark/LICENSE
+  s_ac6f6ff71ba4b8::t_8cc083f923fc37 1-201
+energent_benchmark/README.md
+  s_ac6f6ff71ba4b8::t_81a5375ee8f47c 1-103
+energent_benchmark/index_v2/README.md
+  s_ac6f6ff71ba4b8::t_debb724b8f1265 1-172
+energent_benchmark/index_v2/datasets/power_trade_standard_v2/cases.jsonl
+  s_ac6f6ff71ba4b8::t_b4d4362b9be1eb 1-100
+energent_benchmark/index_v2/datasets/power_trade_standard_v2/suite.yaml
+  s_ac6f6ff71ba4b8::t_a4946d767da719 1-91
+energent_benchmark/index_v2/evaluation/README.md
+  s_ac6f6ff71ba4b8::t_8ad8e2b4393dab 1-48
+energent_benchmark/index_v2/evaluation/benchmark.py
+  s_ac6f6ff71ba4b8::t_9e7e0e1d98584b 1-176
+energent_benchmark/index_v2/evaluation/dataset.py
+  s_ac6f6ff71ba4b8::t_dad12dc6e76fbc 1-97
+energent_benchmark/index_v2/evaluation/scoring.py
+  s_ac6f6ff71ba4b8::t_c221f647a17264 1-127
+energent_benchmark/index_v2/index.html
+  s_ac6f6ff71ba4b8::t_3176ab4f3bbc3e 1-2174
+energent_benchmark/index_v2/rankings/README.md
+  s_ac6f6ff71ba4b8::t_4e4c7e81b65f7c 1-100
+energent_benchmark/index_v2/rankings/efficiency-index.json
+  s_ac6f6ff71ba4b8::t_2b6d9741390680 1-105
+energent_benchmark/index_v2/rankings/execution-index.json
+  s_ac6f6ff71ba4b8::t_d26744b530a002 1-105
+energent_benchmark/index_v2/rankings/orchestration-index.json
+  s_ac6f6ff71ba4b8::t_a01f1ed93ef910 1-105
+energent_benchmark/index_v2/rankings/outcome-index.json
+  s_ac6f6ff71ba4b8::t_f47992f1dce4f7 1-105
+energent_benchmark/index_v2/rankings/total-index.json
+  s_ac6f6ff71ba4b8::t_52623a10156e4e 1-105
+energent_benchmark/index_v2/results/README.md
+  s_ac6f6ff71ba4b8::t_2c776ebead9fb9 1-39
+energent_benchmark/index_v2/results/agentscope/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_b352ff22361fbc 1-100
+energent_benchmark/index_v2/results/codex/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_5bb74c57ebeba5 1-100
+energent_benchmark/index_v2/results/crewai/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_aa793d0b843cad 1-100
+energent_benchmark/index_v2/results/energent-harness/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_63668fa178bb16 1-100
+energent_benchmark/index_v2/results/google-adk/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_109947663ada10 1-100
+energent_benchmark/index_v2/results/goose/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_59ded839f9ff75 1-100
+energent_benchmark/index_v2/results/hermes/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_74f782d483c351 1-100
+energent_benchmark/index_v2/results/langgraph/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_e2c748279b7c2f 1-100
+energent_benchmark/index_v2/results/manifest.json
+  s_ac6f6ff71ba4b8::t_722483fffb8743 1-103
+energent_benchmark/index_v2/results/openclaw/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_57d38367e64b14 1-100
+energent_benchmark/index_v2/results/opencode/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_244df8a8fc6099 1-100
+energent_benchmark/index_v2/results/pi/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_f8861237e985f8 1-100
+energent_benchmark/index_v2/results/workbuddy/case-results.jsonl
+  s_ac6f6ff71ba4b8::t_a0b9b41c743834 1-100
+energent_benchmark/index_v2/scoring/scoring-policy.json
+  s_ac6f6ff71ba4b8::t_5032a3d5a64b85 1-133
+energent_benchmark/index_v2/scoring/scoring-standard.md
+  s_ac6f6ff71ba4b8::t_0590c4f7bd6946 1-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c4124ac876a434a248b9dc7cfae49c65dad9a46e",
+  "prompts": {},
+  "sessions": {
+    "s_ac6f6ff71ba4b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a5c-02e5-7d91-9272-0532c82830f6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "折一 <zheyi.rk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_addd6649c13015": 51
+  }
+}
